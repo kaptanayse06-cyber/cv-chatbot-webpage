@@ -2,26 +2,34 @@
   "basics": {
     "name": "Ayşe Naz Kaptan",
     "studentNumber": "2024502081",
-    "title": "Computer Science Student & Full-Stack Developer",
-    "tagline": "Building clean web applications, practical AI tools, and reliable backend services.",
+    "title": "Management Information Systems Student",
+    "tagline": "2nd-year undergraduate at Boğaziçi University building web applications and practical AI tools.",
     "location": "Istanbul, Turkey",
-    "email": "ayse.kaptan@example.com",
-    "phone": "+90 555 000 00 00",
+    "email": "kaptanayse06@gmail.com",
+    "phone": "+90 533 960 52 93",
     "website": "https://github.com/kaptanayse06-cyber",
     "links": [
       { "label": "GitHub", "url": "https://github.com/kaptanayse06-cyber" }
     ],
-    "summary": "Computer Science undergraduate (Student No: 2024502081) focused on web development, REST APIs, and AI integrations. Passionate about turning complex problems into intuitive, fast, and accessible software products."
+    "summary": "2nd-year Management Information Systems undergraduate at Boğaziçi University (Student No: 2024502081, GPA: 3.39 / 4.00) interested in web development, information systems, REST APIs, and AI integrations."
   },
   "education": [
     {
-      "institution": "Example Technical University",
-      "degree": "B.Sc. in Computer Science & Engineering",
-      "period": "2024 – 2028 (Expected)",
-      "gpa": "3.72 / 4.00",
+      "institution": "Boğaziçi University",
+      "degree": "B.S. in Management Information Systems",
+      "period": "2nd Year Undergraduate (Current)",
+      "gpa": "3.39 / 4.00",
       "details": [
         "Student Number: 2024502081",
-        "Relevant Coursework: Web Programming, Artificial Intelligence, Database Systems, Software Engineering, Computer Networks"
+        "Relevant Coursework: Management Information Systems, Web Programming, Database Systems, Software Engineering"
+      ]
+    },
+    {
+      "institution": "Bursa Anadolu High School",
+      "degree": "High School Diploma",
+      "period": "Graduated 2020",
+      "details": [
+        "Bursa, Turkey"
       ]
     }
   ],
@@ -38,8 +46,8 @@
       ]
     },
     {
-      "role": "Undergraduate Teaching Assistant",
-      "company": "Example Technical University",
+      "role": "Undergraduate Teaching Assistant (Placeholder)",
+      "company": "Sample Organization",
       "location": "Istanbul",
       "period": "Feb 2025 – Jun 2025",
       "highlights": [
