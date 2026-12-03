@@ -1,27 +1,27 @@
 {
   "basics": {
-    "name": "Alex Morgan",
+    "name": "Ayşe Naz Kaptan",
+    "studentNumber": "2024502081",
     "title": "Computer Science Student & Full-Stack Developer",
     "tagline": "Building clean web applications, practical AI tools, and reliable backend services.",
     "location": "Istanbul, Turkey",
-    "email": "alex.morgan@example.com",
+    "email": "ayse.kaptan@example.com",
     "phone": "+90 555 000 00 00",
-    "website": "https://alexmorgan.example.com",
+    "website": "https://github.com/kaptanayse06-cyber",
     "links": [
-      { "label": "GitHub", "url": "https://github.com/alexmorgan" },
-      { "label": "LinkedIn", "url": "https://linkedin.com/in/alexmorgan" }
+      { "label": "GitHub", "url": "https://github.com/kaptanayse06-cyber" }
     ],
-    "summary": "Final-year Computer Science undergraduate with hands-on experience in web development, REST APIs, and LLM integrations. Passionate about turning complex problems into intuitive, fast, and accessible software products."
+    "summary": "Computer Science undergraduate (Student No: 2024502081) focused on web development, REST APIs, and AI integrations. Passionate about turning complex problems into intuitive, fast, and accessible software products."
   },
   "education": [
     {
       "institution": "Example Technical University",
       "degree": "B.Sc. in Computer Science & Engineering",
-      "period": "2022 – 2026 (Expected)",
+      "period": "2024 – 2028 (Expected)",
       "gpa": "3.72 / 4.00",
       "details": [
-        "Relevant Coursework: Web Programming, Artificial Intelligence, Database Systems, Software Engineering, Computer Networks",
-        "Active member of the University Software & AI Club"
+        "Student Number: 2024502081",
+        "Relevant Coursework: Web Programming, Artificial Intelligence, Database Systems, Software Engineering, Computer Networks"
       ]
     }
   ],
@@ -54,21 +54,21 @@
       "period": "2026",
       "tech": ["Node.js", "Express", "Gemini API", "HTML/CSS/JS", "Render"],
       "description": "Responsive personal CV webpage featuring a light/dark theme, print-ready PDF export, and a Gemini-powered chatbot grounded in structured CV data.",
-      "link": "https://github.com/alexmorgan/cv-chatbot"
+      "link": "https://github.com/kaptanayse06-cyber/cv-chatbot-webpage"
     },
     {
       "name": "Campus Study Room Finder",
       "period": "2025",
       "tech": ["JavaScript", "Express", "PostgreSQL", "REST API"],
       "description": "Web application allowing students to check real-time study room availability and reserve slots on campus.",
-      "link": "https://github.com/alexmorgan/study-room-finder"
+      "link": "https://github.com/kaptanayse06-cyber"
     },
     {
       "name": "Smart Lecture Note Summarizer",
       "period": "2025",
       "tech": ["Python", "FastAPI", "LLM APIs", "Markdown"],
       "description": "Tool that converts uploaded lecture transcripts into structured study guides and flashcards.",
-      "link": "https://github.com/alexmorgan/lecture-summarizer"
+      "link": "https://github.com/kaptanayse06-cyber"
     }
   ],
   "skills": {
@@ -86,13 +86,13 @@
     "Google Cloud Digital Leader Prep (2025)"
   ],
   "chatbot": {
-    "assistantName": "CV Assistant",
-    "welcomeMessage": "Hi! I'm Alex's CV Assistant. Ask me anything about their education, projects, experience, or technical skills.",
+    "assistantName": "Ayşe's CV Assistant",
+    "welcomeMessage": "Hi! I'm Ayşe Naz Kaptan's CV Assistant. Ask me anything about her education, student details, projects, experience, or technical skills.",
     "suggestedQuestions": [
-      "What are Alex's strongest technical skills?",
-      "Tell me about the software engineering internship.",
-      "Which projects has Alex built recently?",
-      "How can I contact Alex?"
+      "What is Ayşe Naz Kaptan's student number?",
+      "What are Ayşe's strongest technical skills?",
+      "Which projects has Ayşe built recently?",
+      "How can I contact Ayşe?"
     ]
   }
 }

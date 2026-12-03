@@ -44,6 +44,9 @@
     // Contact strip
     const contactEl = $('cv-contact');
     contactEl.replaceChildren();
+    if (basics.studentNumber) {
+      contactEl.appendChild(el('span', 'contact-item', `Student No: ${basics.studentNumber}`));
+    }
     if (basics.location) {
       contactEl.appendChild(el('span', 'contact-item', basics.location));
     }
