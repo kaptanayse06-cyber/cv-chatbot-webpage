@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: cv-chatbot-webpage
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: GOOGLE_STUDIO_API
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite

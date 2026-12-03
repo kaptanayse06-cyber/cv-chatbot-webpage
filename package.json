@@ -1,0 +1,16 @@
+{
+  "name": "cv-chatbot-webpage",
+  "version": "1.0.0",
+  "description": "Personal CV webpage with an AI chatbot powered by Google Gemini",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
