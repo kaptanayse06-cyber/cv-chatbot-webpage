@@ -87,7 +87,8 @@
   },
   "languages": [
     { "name": "Turkish", "level": "Native" },
-    { "name": "English", "level": "Fluent (C1)" }
+    { "name": "English", "level": "Fluent (C1)" },
+    { "name": "Italian", "level": "A2" }
   ],
   "certifications": [
     "Responsive Web Design — freeCodeCamp (2024)",
